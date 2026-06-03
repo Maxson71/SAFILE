@@ -1,0 +1,16 @@
+/.venv/
+/.idea/
+/.context/
+/.vs/
+/build/
+/storage/
+__pycache__/
+*.py[cod]
+*.docx
+/test_write_probe.tmp
+/tmp*/
+/.mounted_sessions.json
+/.onthefly_sessions.json
+/tests/.runtime/*
+!/tests/.runtime/.gitkeep
+/AGENTS.md
